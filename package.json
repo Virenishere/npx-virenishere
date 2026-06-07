@@ -1,0 +1,36 @@
+{
+  "name": "virenishere",
+  "version": "1.0.0",
+  "description": "Modern interactive CLI business card for Viren — built with Node.js",
+  "bin": {
+    "virenishere": "./card.js"
+  },
+  "main": "card.js",
+  "scripts": {
+    "start": "node card.js"
+  },
+  "keywords": [
+    "cli",
+    "business-card",
+    "npx",
+    "portfolio",
+    "developer-card",
+    "interactive"
+  ],
+  "author": "Viren",
+  "license": "MIT",
+  "preferGlobal": true,
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "card.js",
+    "data.json",
+    "utils/"
+  ],
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6"
+  }
+}

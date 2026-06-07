@@ -1,0 +1,73 @@
+{
+  "name": "Virender Prasad",
+  "title": "Backend & Full-Stack Engineer",
+  "tagline": "Building production-grade systems | APIs | Async pipelines | Cloud",
+  "about": "Backend and Full-Stack Engineer with 1+ years of experience building production-grade systems across REST APIs, asynchronous job pipelines, and cloud infrastructure. Proficient in Node.js, TypeScript, Redis, and PostgreSQL, with applied knowledge of system design, concurrency, and distributed data processing. Track record of shipping reliable backend services handling multi-platform integrations, AI-powered workflows, and real-time analytics at production scale.",
+  "skills": {
+    "Languages": ["TypeScript", "JavaScript (ES6+)", "Python", "SQL"],
+    "Backend & Systems": ["Node.js", "Express", "REST API Design", "BullMQ", "Redis", "Async Processing", "Convex", "System Design"],
+    "Databases": ["MongoDB", "PostgreSQL", "DynamoDB", "Mongoose ODM"],
+    "Frontend": ["React", "Next.js", "Tailwind CSS", "Zustand", "Framer Motion", "Radix UI", "shadcn/UI", "TanStack Query"],
+    "AI & LLMs": ["OpenAI API (GPT-4)", "Cerebras LLM", "Prompt Engineering", "LLM Integration"],
+    "DevOps & Cloud": ["Docker", "GitHub Actions (CI/CD)", "Hetzner Cloud", "Linux", "Vercel", "Clerk Auth"],
+    "CS Fundamentals": ["Data Structures & Algorithms", "Concurrency", "Complexity Analysis", "Distributed Systems"],
+    "Tools": ["Git", "Postman", "Figma", "JIRA"]
+  },
+  "experience": [
+    {
+      "role": "Full-Stack Engineer",
+      "company": "Peeker AI - New York, US (Remote)",
+      "duration": "Nov 2025 - Present",
+      "description": "Architected an event-driven Admin Dashboard in React (TS) and Node.js/Express, unifying SaaS subscription management, webhook routing, and live analytics. Built async job pipelines for 7 platforms (Stripe, PostHog, Cal.com, Make.com, etc.) with BullMQ + Redis - cut failed job rates by 90% via retry logic and DLQs. Developed a GPT-4-powered analytics backend generating live revenue and churn reports, saving ~3 hrs/week of manual work. Containerized services with Docker, deployed to Hetzner Cloud, set up GitHub Actions CI/CD."
+    },
+    {
+      "role": "Full-Stack Developer Intern",
+      "company": "Loop It Methods Pvt. Ltd. - Noida, India",
+      "duration": "Aug 2025 - Nov 2025",
+      "description": "Delivered a no-code Website Builder with a recursive component tree engine supporting infinite nested draggable elements. Engineered a Rich Text Editor from scratch with a custom AST-based document model and element inserter - cut content creation time by 40%. Improved rendering performance using React, Next.js, and Zustand."
+    },
+    {
+      "role": "Full-Stack Developer Intern",
+      "company": "Image Pipeline - Delaware, US (Remote)",
+      "duration": "Jan 2025 - Apr 2025",
+      "description": "Built a concurrent Text-to-Image generation backend integrating SDXL LLM APIs (inpainting, upscaling, style switching) for hundreds of simultaneous beta users. Built a full-featured canvas app in Next.js + Zustand + TanStack Query with client-side caching. Integrated Clerk Auth with DynamoDB and Tawk.to live chat."
+    },
+    {
+      "role": "Technical Support Engineer",
+      "company": "Teleperformance (Adobe) - Gurugram, India",
+      "duration": "Dec 2022 - Jul 2024",
+      "description": "Partnered with Adobe engineering via JIRA on creative workflows, After Effects scripting, and enterprise AD provisioning. Cut avg case resolution time by 40% and raised CSAT by 25% via structured troubleshooting trees adopted across a 100+ agent team. Authored training docs and led KT sessions for 50+ new hires."
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "NextFlow",
+      "description": "Workflow automation platform - REST API backend with stateful task orchestration, low-latency event routing, and concurrent job execution. Sub-second load times under concurrent load.",
+      "link": "https://github.com/Virenishere"
+    },
+    {
+      "name": "BuildFolio",
+      "description": "AI-powered resume builder - modular Node.js + TypeScript content pipeline that produces a full resume draft in under 10s. Cerebras LLM via Python microservice; React + Tailwind + Zustand + Framer Motion frontend.",
+      "link": "https://github.com/Virenishere"
+    },
+    {
+      "name": "BrainPin",
+      "description": "Full-stack CMS - Express + MongoDB REST API with JWT auth, Zod validation, bcryptjs hashing. Query/indexing tuned for <200ms reads. React frontend with Zustand, Radix UI, Framer Motion, dark/light theming.",
+      "link": "https://github.com/Virenishere"
+    }
+  ],
+  "social": {
+    "Portfolio": "https://virenishere.vercel.app",
+    "GitHub": "https://github.com/Virenishere",
+    "LinkedIn": "https://linkedin.com/in/virenderprasad",
+    "Email": "virender288@gmail.com",
+    "Phone": "+91 8376036852",
+    "Location": "Delhi, India"
+  },
+  "education": {
+    "degree": "B.Tech - Electronics & Communication Engineering",
+    "institution": "Govind Ballabh Pant Institute of Engineering and Technology (GBPIET), Uttarakhand",
+    "duration": "Jul 2017 - Sep 2021"
+  },
+  "npx": "npx virenishere"
+}
