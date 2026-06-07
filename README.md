@@ -273,4 +273,4 @@ Suggestions welcome! Open an issue or PR at [github.com/Virenishere/npx-virenish
 <p align="center">
   Built with <code>chalk</code>, <code>boxen</code>, and <code>inquirer</code><br/>
   <sub>If you found this useful, give it a ⭐ on GitHub!</sub>
-</p>
+</p># npx-virenishere
